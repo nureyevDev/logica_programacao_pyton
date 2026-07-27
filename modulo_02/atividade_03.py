@@ -1,7 +1,18 @@
-nome = "João" #varialvel tipo string
-idade = 18 # variavel tipo int
-cidade = "Teresina" # variavel tipo string
+nome = input("Digite seu nome: ")
+peso = float(input("Digite seu peso: "))
+altura = float(input("Digite sua altura: "))
 
-valor1 = 150 # variavel tipo int
-valor2 = 3 # variavel tipo int
-multiplicacao = valor1*valor2 # operacao aritimetica, quee esta realizando uma multiplicacao
+imc = peso / (altura * altura)
+
+if imc >= 40:
+    print("Obesidade grau III (GRAVE)!")
+elif imc >= 35:
+    print("Obesidade grau II")
+elif imc >= 30:
+    print("Obesidade grau I")
+elif imc >= 25:
+    print("Sobrepeso")
+elif imc >= 18.5:
+    print("Peso normal")
+else:
+    print("Baixo peso")

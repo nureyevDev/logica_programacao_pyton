@@ -1,0 +1,16 @@
+nome = input("Digite o nome do aluno: ")
+idade = int(input("Digite a idade do aluno: "))
+cidade = input("Digite a cidade onde mora: ")
+altura = float(input("Digite a altura do aluno em metros: "))
+
+print("\n==== Relatório do Estudante ====\n")
+print(f"Nome: {nome}")
+print(f"Idade: {idade} anos")
+print(f"Cidade: {cidade}")
+print(f"Altura: {altura:.2f} m")
+
+print("\n==== Tipos de Dados ====\n")
+print(f"nome: {type(nome)}")
+print(f"idade: {type(idade)}")
+print(f"cidade: {type(cidade)}")
+print(f"altura: {type(altura)}")
