@@ -6,3 +6,5 @@ elif nota_final >= 5:
     print("Recuperação!")
 else:
     print("Reprovado!")
+    
+print("\n===== FIM DO PROGRAMA=====")

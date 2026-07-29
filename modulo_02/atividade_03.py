@@ -16,3 +16,5 @@ elif imc >= 18.5:
     print("Peso normal")
 else:
     print("Baixo peso")
+    
+print("\n===== FIM DO PROGRAMA=====")
