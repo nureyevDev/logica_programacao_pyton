@@ -6,5 +6,7 @@ nomes = [
     "Nureyev."
 ]
 
-nomes.sort()
-print(nomes)
+nome = input("Digite seu nome: ")
+nomes.append(nome)
+
+print(f"{nomes}")
