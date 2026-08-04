@@ -1,12 +1,7 @@
+alunos = []
 
-nomes = [
-    "Hudson, "
-    "Claudio, "
-    "Flavio, "
-    "Nureyev."
-]
-
-nome = input("Digite seu nome: ")
-nomes.append(nome)
-
-print(f"{nomes}")
+for i in range(5):
+    aluno = input(f"Digite o nome do {i+1}º aluno: ")
+    alunos.append(aluno)
+    
+print(alunos)
