@@ -38,7 +38,7 @@ for aluno in alunos:
     if aluno[5] == "Aprovado":
         aprovados += 1
 
-print("\nESTATÍSTICAS DA TURMA")
+print("\n=== ESTATÍSTICAS DA TURMA ===\n")
 print("Total de alunos:", len(alunos))
 print("Média geral:", sum(medias) / len(alunos))
 print("Maior média:", max(medias))
