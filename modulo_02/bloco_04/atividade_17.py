@@ -1,7 +1,7 @@
 produtos = []
 
 while True:
-    nome = input("Digite o nome do produto ou (fim) para parar: ")
+    nome = input("Digite o nome do produto ou (fim) para encerrar: ")
     
     if nome.lower() == "fim":
         break

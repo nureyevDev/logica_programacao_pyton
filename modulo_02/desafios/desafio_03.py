@@ -31,7 +31,6 @@ for aluno in alunos:
     print(f"Nome: {aluno[0]}")
     print(f"Média: {aluno}")
     print(f"Situação: {aluno[2]}")
-    print("-" * 40)
 
 maior_media = max(medias)
 menor_media = min(medias)
