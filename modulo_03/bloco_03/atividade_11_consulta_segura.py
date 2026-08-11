@@ -6,3 +6,7 @@ consulta_segura["Cidade"] = input("Digite sua cidade: ")
 
 print(consulta_segura)
 
+chave = input("\nQual chave deseja consultar: ")
+resultado_busca = consulta_segura.get(chave, "Chave não encontrada!")
+
+print(f"{resultado_busca}")
