@@ -1,14 +1,14 @@
 atualizacao_produto = {
-    "Nome": "Gabinete",
-    "Preço": 500,
-    "Quantidade": 25,
+    "nome": "Gabinete",
+    "preço": 500,
+    "quantidade": 25,
     
 }
 
 print(f"{atualizacao_produto}\n")
 
 atualizacao_produto["categoria"] = input('Adicione a categoria do produto: ')
-atualizacao_produto["Preço"] = float(input('Atualize o preço do produto: '))
-atualizacao_produto["Quantidade"] = int(input('Atualiza a quantidade em estoque: '))
+atualizacao_produto["preço"] = float(input('Atualize o preço do produto: '))
+atualizacao_produto["quantidade"] = int(input('Atualiza a quantidade em estoque: '))
 
 print(atualizacao_produto)
