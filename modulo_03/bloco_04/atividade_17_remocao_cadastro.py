@@ -1,6 +1,6 @@
 estudantes = []
 
-print("--- CADASTRO DE ESTUDANTES ---")
+print("=== CADASTRO DE ESTUDANTES ===")
 for i in range(4):
     print(f"\nDados do {i+1}º estudante:")
     nome = input("Nome: ")
@@ -10,7 +10,7 @@ for i in range(4):
     novo_estudante = {"nome": nome, "idade": idade, "curso": curso}
     estudantes.append(novo_estudante)
 
-print("\n--- CADASTRO CONCLUÍDO COM SUCESSO ---")
+print("\n=== CADASTRO CONCLUÍDO COM SUCESSO ===")
 
 busca = input("\nDigite o nome do estudante que deseja remover: ")
 
@@ -35,7 +35,7 @@ if estudante_localizado:
 else:
     print(f"\nErro: O estudante '{busca}' não foi encontrado.")
 
-print("\n--- LISTA DE ESTUDANTES RESTANTES ---")
+print("\n=== LISTA DE ESTUDANTES RESTANTES ===")
 if estudantes:
     for aluno in estudantes:
         print(f"Nome: {aluno['nome']} | Idade: {aluno['idade']} anos | Curso: {aluno['curso']}")

@@ -1,4 +1,3 @@
-# Solicite ao usuário cinco notas e armazene-as em uma lista. Crie uma função que receba essa lista e retorne a maior nota, a menor nota e a média. Utilize desempacotamento para receber e apresentar os resultados.
 def analise_notas(notas):
     menor = min(notas)
     maior = max(notas)

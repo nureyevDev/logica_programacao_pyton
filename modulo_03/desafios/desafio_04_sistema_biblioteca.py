@@ -21,7 +21,7 @@ while True:
     match opcao:
         case 1:
             informacao = input("\nQual informação deseja? - (titulo, autor, ano ou disponibilidade): ")
-            resultado = cadastro_livro.get(informacao, "Informação não encontrada")
+            resultado = cadastro_livro.get(informacao, "Livro não encontrado")
             print(resultado)
         
         case 2:
